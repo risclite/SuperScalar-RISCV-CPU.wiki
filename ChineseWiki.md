@@ -6,3 +6,5 @@
 [[可配置缓存器|ChineseBuffer]]
 
 [[指令集分类|ChineseInstr]]
+
+[[乱序和多发射|ChineseOutoforder]]
