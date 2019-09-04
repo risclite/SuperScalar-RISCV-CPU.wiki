@@ -1,1 +1,2 @@
-[[简介][ChineseIntro]]
+
+[[简介|ChineseIntro]]
