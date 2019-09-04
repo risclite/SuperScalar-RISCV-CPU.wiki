@@ -12,3 +12,5 @@
 [[6 SSRV的顶层和开发环境|ChineseTop]]
 
 [[7 instrman模块|ChineseInstrman]]
+
+[[8 instrbits模块|ChineseInstrbits]]
