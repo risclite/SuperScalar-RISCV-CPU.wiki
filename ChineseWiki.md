@@ -10,3 +10,5 @@
 [[5 乱序和多发射|ChineseOutoforder]]
 
 [[6 SSRV的顶层和开发环境|ChineseTop]]
+
+[[7 instrman模块|ChineseInstrman]]
