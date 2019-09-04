@@ -2,3 +2,5 @@
 [[简介|ChineseIntro]]
 
 [[SSRV项目|ChineseProj]]
+
+[[可配置缓存器|ChineseBuffer]]
