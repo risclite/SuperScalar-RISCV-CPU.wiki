@@ -4,3 +4,5 @@
 [[SSRV项目|ChineseProj]]
 
 [[可配置缓存器|ChineseBuffer]]
+
+[[指令集分类|ChineseInstr]]
