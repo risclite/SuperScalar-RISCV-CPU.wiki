@@ -1,12 +1,12 @@
 
-[[简介|ChineseIntro]]
+[[1 简介|ChineseIntro]]
 
-[[SSRV项目|ChineseProj]]
+[[2 SSRV项目|ChineseProj]]
 
-[[可配置缓存器|ChineseBuffer]]
+[[3 可配置缓存器|ChineseBuffer]]
 
-[[指令集分类|ChineseInstr]]
+[[4 指令集分类|ChineseInstr]]
 
-[[乱序和多发射|ChineseOutoforder]]
+[[5 乱序和多发射|ChineseOutoforder]]
 
-[[SSRV的顶层和开发环境|ChineseTop]]
+[[6 SSRV的顶层和开发环境|ChineseTop]]
